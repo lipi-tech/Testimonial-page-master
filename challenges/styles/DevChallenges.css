@@ -1,0 +1,121 @@
+.dark-2 {
+    color: #474747;
+}
+
+.challenges {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 100px 30px;
+    gap: 30px;
+    /* দুই পাশের ফাঁকা */
+}
+
+.reviewers {
+    flex: 1;
+    /* ৫০% জায়গা */
+    max-width: 50%;
+}
+
+.pictures {
+    flex: 1;
+    /* ৫০% জায়গা */
+    max-width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.google {
+
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.06);
+    max-width: 300px;
+    align-self: flex-end;
+
+}
+
+.meta {
+
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.06);
+    gap: 10px;
+    margin-top: 30px;
+    max-width: 300px;
+    align-self: flex-start;
+}
+
+.icon-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFD54F;
+    /* হলুদ ব্যাকগ্রাউন্ড */
+    color: white;
+    /* স্টার সাদা */
+    font-size: 20px;
+    /* স্টারের সাইজ */
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    /* গোলাকার */
+    margin-bottom: 10px;
+    /* হেডিং থেকে ফাঁকা */
+}
+
+@media screen and (max-width: 412px) {
+
+    .challenges {
+        flex-direction: column;
+        /* এক কলাম */
+
+    }
+
+    .reviewers,
+    .pictures {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .pictures {
+        align-items: stretch;
+        /* parent ডান/বাম নয়, পুরো প্রস্থ */
+    }
+
+    .google,
+    .meta {
+        max-width: 100%;
+        /* 100% width */
+        width: 100%;
+        align-self: auto;
+        /* desktop-এর offset রিসেট */
+        margin-top: 0;
+    }
+}
+
+/*tablet specific media query*/
+@media screen and (min-width:412px) and (max-width:1024px) {
+    .challenges {
+        flex-direction: column;
+        /* এক কলাম */
+
+    }
+
+    .reviewers,
+    .pictures {
+        max-width: 100%;
+        width: 100%;
+    }
+    .google {
+        margin-right: 200px;
+   
+    
+
+}
+.meta{
+    margin-left: 200px;
+}
+
+}
